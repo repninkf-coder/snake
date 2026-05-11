@@ -1,0 +1,44 @@
+[
+{
+  "directory": "/home/kostia/code/myproject1/out/build/GCC 13.3.0 x86_64-linux-gnu",
+  "command": "/usr/bin/g++  -I/home/kostia/code/myproject1/include -isystem /usr/include/SDL2 -g -std=gnu++17 -o CMakeFiles/snake.dir/src/Collideable.cpp.o -c /home/kostia/code/myproject1/src/Collideable.cpp",
+  "file": "/home/kostia/code/myproject1/src/Collideable.cpp",
+  "output": "CMakeFiles/snake.dir/src/Collideable.cpp.o"
+},
+{
+  "directory": "/home/kostia/code/myproject1/out/build/GCC 13.3.0 x86_64-linux-gnu",
+  "command": "/usr/bin/g++  -I/home/kostia/code/myproject1/include -isystem /usr/include/SDL2 -g -std=gnu++17 -o CMakeFiles/snake.dir/src/Food.cpp.o -c /home/kostia/code/myproject1/src/Food.cpp",
+  "file": "/home/kostia/code/myproject1/src/Food.cpp",
+  "output": "CMakeFiles/snake.dir/src/Food.cpp.o"
+},
+{
+  "directory": "/home/kostia/code/myproject1/out/build/GCC 13.3.0 x86_64-linux-gnu",
+  "command": "/usr/bin/g++  -I/home/kostia/code/myproject1/include -isystem /usr/include/SDL2 -g -std=gnu++17 -o CMakeFiles/snake.dir/src/Screen.cpp.o -c /home/kostia/code/myproject1/src/Screen.cpp",
+  "file": "/home/kostia/code/myproject1/src/Screen.cpp",
+  "output": "CMakeFiles/snake.dir/src/Screen.cpp.o"
+},
+{
+  "directory": "/home/kostia/code/myproject1/out/build/GCC 13.3.0 x86_64-linux-gnu",
+  "command": "/usr/bin/g++  -I/home/kostia/code/myproject1/include -isystem /usr/include/SDL2 -g -std=gnu++17 -o CMakeFiles/snake.dir/src/Section.cpp.o -c /home/kostia/code/myproject1/src/Section.cpp",
+  "file": "/home/kostia/code/myproject1/src/Section.cpp",
+  "output": "CMakeFiles/snake.dir/src/Section.cpp.o"
+},
+{
+  "directory": "/home/kostia/code/myproject1/out/build/GCC 13.3.0 x86_64-linux-gnu",
+  "command": "/usr/bin/g++  -I/home/kostia/code/myproject1/include -isystem /usr/include/SDL2 -g -std=gnu++17 -o CMakeFiles/snake.dir/src/Snake.cpp.o -c /home/kostia/code/myproject1/src/Snake.cpp",
+  "file": "/home/kostia/code/myproject1/src/Snake.cpp",
+  "output": "CMakeFiles/snake.dir/src/Snake.cpp.o"
+},
+{
+  "directory": "/home/kostia/code/myproject1/out/build/GCC 13.3.0 x86_64-linux-gnu",
+  "command": "/usr/bin/g++  -I/home/kostia/code/myproject1/include -isystem /usr/include/SDL2 -g -std=gnu++17 -o CMakeFiles/snake.dir/src/Wall.cpp.o -c /home/kostia/code/myproject1/src/Wall.cpp",
+  "file": "/home/kostia/code/myproject1/src/Wall.cpp",
+  "output": "CMakeFiles/snake.dir/src/Wall.cpp.o"
+},
+{
+  "directory": "/home/kostia/code/myproject1/out/build/GCC 13.3.0 x86_64-linux-gnu",
+  "command": "/usr/bin/g++  -I/home/kostia/code/myproject1/include -isystem /usr/include/SDL2 -g -std=gnu++17 -o CMakeFiles/snake.dir/src/main.cpp.o -c /home/kostia/code/myproject1/src/main.cpp",
+  "file": "/home/kostia/code/myproject1/src/main.cpp",
+  "output": "CMakeFiles/snake.dir/src/main.cpp.o"
+}
+]

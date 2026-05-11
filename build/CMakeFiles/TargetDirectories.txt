@@ -1,0 +1,3 @@
+/home/kostia/code/myproject1/build/CMakeFiles/snake.dir
+/home/kostia/code/myproject1/build/CMakeFiles/edit_cache.dir
+/home/kostia/code/myproject1/build/CMakeFiles/rebuild_cache.dir
