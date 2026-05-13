@@ -53,10 +53,10 @@ RM = /usr/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /home/kostia/code/myproject1
+CMAKE_SOURCE_DIR = /home/kostia/code/myproject2
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = "/home/kostia/code/myproject1/out/build/GCC 13.3.0 x86_64-linux-gnu"
+CMAKE_BINARY_DIR = "/home/kostia/code/myproject2/out/build/GCC 13.3.0 x86_64-linux-gnu"
 
 # Include any dependencies generated for this target.
 include CMakeFiles/snake.dir/depend.make
@@ -70,102 +70,102 @@ include CMakeFiles/snake.dir/progress.make
 include CMakeFiles/snake.dir/flags.make
 
 CMakeFiles/snake.dir/src/Collideable.cpp.o: CMakeFiles/snake.dir/flags.make
-CMakeFiles/snake.dir/src/Collideable.cpp.o: /home/kostia/code/myproject1/src/Collideable.cpp
+CMakeFiles/snake.dir/src/Collideable.cpp.o: /home/kostia/code/myproject2/src/Collideable.cpp
 CMakeFiles/snake.dir/src/Collideable.cpp.o: CMakeFiles/snake.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/home/kostia/code/myproject1/out/build/GCC 13.3.0 x86_64-linux-gnu/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object CMakeFiles/snake.dir/src/Collideable.cpp.o"
-	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/snake.dir/src/Collideable.cpp.o -MF CMakeFiles/snake.dir/src/Collideable.cpp.o.d -o CMakeFiles/snake.dir/src/Collideable.cpp.o -c /home/kostia/code/myproject1/src/Collideable.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/home/kostia/code/myproject2/out/build/GCC 13.3.0 x86_64-linux-gnu/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object CMakeFiles/snake.dir/src/Collideable.cpp.o"
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/snake.dir/src/Collideable.cpp.o -MF CMakeFiles/snake.dir/src/Collideable.cpp.o.d -o CMakeFiles/snake.dir/src/Collideable.cpp.o -c /home/kostia/code/myproject2/src/Collideable.cpp
 
 CMakeFiles/snake.dir/src/Collideable.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/snake.dir/src/Collideable.cpp.i"
-	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/kostia/code/myproject1/src/Collideable.cpp > CMakeFiles/snake.dir/src/Collideable.cpp.i
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/kostia/code/myproject2/src/Collideable.cpp > CMakeFiles/snake.dir/src/Collideable.cpp.i
 
 CMakeFiles/snake.dir/src/Collideable.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/snake.dir/src/Collideable.cpp.s"
-	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/kostia/code/myproject1/src/Collideable.cpp -o CMakeFiles/snake.dir/src/Collideable.cpp.s
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/kostia/code/myproject2/src/Collideable.cpp -o CMakeFiles/snake.dir/src/Collideable.cpp.s
 
 CMakeFiles/snake.dir/src/Food.cpp.o: CMakeFiles/snake.dir/flags.make
-CMakeFiles/snake.dir/src/Food.cpp.o: /home/kostia/code/myproject1/src/Food.cpp
+CMakeFiles/snake.dir/src/Food.cpp.o: /home/kostia/code/myproject2/src/Food.cpp
 CMakeFiles/snake.dir/src/Food.cpp.o: CMakeFiles/snake.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/home/kostia/code/myproject1/out/build/GCC 13.3.0 x86_64-linux-gnu/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object CMakeFiles/snake.dir/src/Food.cpp.o"
-	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/snake.dir/src/Food.cpp.o -MF CMakeFiles/snake.dir/src/Food.cpp.o.d -o CMakeFiles/snake.dir/src/Food.cpp.o -c /home/kostia/code/myproject1/src/Food.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/home/kostia/code/myproject2/out/build/GCC 13.3.0 x86_64-linux-gnu/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object CMakeFiles/snake.dir/src/Food.cpp.o"
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/snake.dir/src/Food.cpp.o -MF CMakeFiles/snake.dir/src/Food.cpp.o.d -o CMakeFiles/snake.dir/src/Food.cpp.o -c /home/kostia/code/myproject2/src/Food.cpp
 
 CMakeFiles/snake.dir/src/Food.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/snake.dir/src/Food.cpp.i"
-	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/kostia/code/myproject1/src/Food.cpp > CMakeFiles/snake.dir/src/Food.cpp.i
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/kostia/code/myproject2/src/Food.cpp > CMakeFiles/snake.dir/src/Food.cpp.i
 
 CMakeFiles/snake.dir/src/Food.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/snake.dir/src/Food.cpp.s"
-	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/kostia/code/myproject1/src/Food.cpp -o CMakeFiles/snake.dir/src/Food.cpp.s
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/kostia/code/myproject2/src/Food.cpp -o CMakeFiles/snake.dir/src/Food.cpp.s
 
 CMakeFiles/snake.dir/src/Screen.cpp.o: CMakeFiles/snake.dir/flags.make
-CMakeFiles/snake.dir/src/Screen.cpp.o: /home/kostia/code/myproject1/src/Screen.cpp
+CMakeFiles/snake.dir/src/Screen.cpp.o: /home/kostia/code/myproject2/src/Screen.cpp
 CMakeFiles/snake.dir/src/Screen.cpp.o: CMakeFiles/snake.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/home/kostia/code/myproject1/out/build/GCC 13.3.0 x86_64-linux-gnu/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_3) "Building CXX object CMakeFiles/snake.dir/src/Screen.cpp.o"
-	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/snake.dir/src/Screen.cpp.o -MF CMakeFiles/snake.dir/src/Screen.cpp.o.d -o CMakeFiles/snake.dir/src/Screen.cpp.o -c /home/kostia/code/myproject1/src/Screen.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/home/kostia/code/myproject2/out/build/GCC 13.3.0 x86_64-linux-gnu/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_3) "Building CXX object CMakeFiles/snake.dir/src/Screen.cpp.o"
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/snake.dir/src/Screen.cpp.o -MF CMakeFiles/snake.dir/src/Screen.cpp.o.d -o CMakeFiles/snake.dir/src/Screen.cpp.o -c /home/kostia/code/myproject2/src/Screen.cpp
 
 CMakeFiles/snake.dir/src/Screen.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/snake.dir/src/Screen.cpp.i"
-	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/kostia/code/myproject1/src/Screen.cpp > CMakeFiles/snake.dir/src/Screen.cpp.i
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/kostia/code/myproject2/src/Screen.cpp > CMakeFiles/snake.dir/src/Screen.cpp.i
 
 CMakeFiles/snake.dir/src/Screen.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/snake.dir/src/Screen.cpp.s"
-	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/kostia/code/myproject1/src/Screen.cpp -o CMakeFiles/snake.dir/src/Screen.cpp.s
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/kostia/code/myproject2/src/Screen.cpp -o CMakeFiles/snake.dir/src/Screen.cpp.s
 
 CMakeFiles/snake.dir/src/Section.cpp.o: CMakeFiles/snake.dir/flags.make
-CMakeFiles/snake.dir/src/Section.cpp.o: /home/kostia/code/myproject1/src/Section.cpp
+CMakeFiles/snake.dir/src/Section.cpp.o: /home/kostia/code/myproject2/src/Section.cpp
 CMakeFiles/snake.dir/src/Section.cpp.o: CMakeFiles/snake.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/home/kostia/code/myproject1/out/build/GCC 13.3.0 x86_64-linux-gnu/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_4) "Building CXX object CMakeFiles/snake.dir/src/Section.cpp.o"
-	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/snake.dir/src/Section.cpp.o -MF CMakeFiles/snake.dir/src/Section.cpp.o.d -o CMakeFiles/snake.dir/src/Section.cpp.o -c /home/kostia/code/myproject1/src/Section.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/home/kostia/code/myproject2/out/build/GCC 13.3.0 x86_64-linux-gnu/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_4) "Building CXX object CMakeFiles/snake.dir/src/Section.cpp.o"
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/snake.dir/src/Section.cpp.o -MF CMakeFiles/snake.dir/src/Section.cpp.o.d -o CMakeFiles/snake.dir/src/Section.cpp.o -c /home/kostia/code/myproject2/src/Section.cpp
 
 CMakeFiles/snake.dir/src/Section.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/snake.dir/src/Section.cpp.i"
-	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/kostia/code/myproject1/src/Section.cpp > CMakeFiles/snake.dir/src/Section.cpp.i
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/kostia/code/myproject2/src/Section.cpp > CMakeFiles/snake.dir/src/Section.cpp.i
 
 CMakeFiles/snake.dir/src/Section.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/snake.dir/src/Section.cpp.s"
-	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/kostia/code/myproject1/src/Section.cpp -o CMakeFiles/snake.dir/src/Section.cpp.s
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/kostia/code/myproject2/src/Section.cpp -o CMakeFiles/snake.dir/src/Section.cpp.s
 
 CMakeFiles/snake.dir/src/Snake.cpp.o: CMakeFiles/snake.dir/flags.make
-CMakeFiles/snake.dir/src/Snake.cpp.o: /home/kostia/code/myproject1/src/Snake.cpp
+CMakeFiles/snake.dir/src/Snake.cpp.o: /home/kostia/code/myproject2/src/Snake.cpp
 CMakeFiles/snake.dir/src/Snake.cpp.o: CMakeFiles/snake.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/home/kostia/code/myproject1/out/build/GCC 13.3.0 x86_64-linux-gnu/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_5) "Building CXX object CMakeFiles/snake.dir/src/Snake.cpp.o"
-	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/snake.dir/src/Snake.cpp.o -MF CMakeFiles/snake.dir/src/Snake.cpp.o.d -o CMakeFiles/snake.dir/src/Snake.cpp.o -c /home/kostia/code/myproject1/src/Snake.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/home/kostia/code/myproject2/out/build/GCC 13.3.0 x86_64-linux-gnu/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_5) "Building CXX object CMakeFiles/snake.dir/src/Snake.cpp.o"
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/snake.dir/src/Snake.cpp.o -MF CMakeFiles/snake.dir/src/Snake.cpp.o.d -o CMakeFiles/snake.dir/src/Snake.cpp.o -c /home/kostia/code/myproject2/src/Snake.cpp
 
 CMakeFiles/snake.dir/src/Snake.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/snake.dir/src/Snake.cpp.i"
-	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/kostia/code/myproject1/src/Snake.cpp > CMakeFiles/snake.dir/src/Snake.cpp.i
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/kostia/code/myproject2/src/Snake.cpp > CMakeFiles/snake.dir/src/Snake.cpp.i
 
 CMakeFiles/snake.dir/src/Snake.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/snake.dir/src/Snake.cpp.s"
-	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/kostia/code/myproject1/src/Snake.cpp -o CMakeFiles/snake.dir/src/Snake.cpp.s
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/kostia/code/myproject2/src/Snake.cpp -o CMakeFiles/snake.dir/src/Snake.cpp.s
 
 CMakeFiles/snake.dir/src/Wall.cpp.o: CMakeFiles/snake.dir/flags.make
-CMakeFiles/snake.dir/src/Wall.cpp.o: /home/kostia/code/myproject1/src/Wall.cpp
+CMakeFiles/snake.dir/src/Wall.cpp.o: /home/kostia/code/myproject2/src/Wall.cpp
 CMakeFiles/snake.dir/src/Wall.cpp.o: CMakeFiles/snake.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/home/kostia/code/myproject1/out/build/GCC 13.3.0 x86_64-linux-gnu/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_6) "Building CXX object CMakeFiles/snake.dir/src/Wall.cpp.o"
-	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/snake.dir/src/Wall.cpp.o -MF CMakeFiles/snake.dir/src/Wall.cpp.o.d -o CMakeFiles/snake.dir/src/Wall.cpp.o -c /home/kostia/code/myproject1/src/Wall.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/home/kostia/code/myproject2/out/build/GCC 13.3.0 x86_64-linux-gnu/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_6) "Building CXX object CMakeFiles/snake.dir/src/Wall.cpp.o"
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/snake.dir/src/Wall.cpp.o -MF CMakeFiles/snake.dir/src/Wall.cpp.o.d -o CMakeFiles/snake.dir/src/Wall.cpp.o -c /home/kostia/code/myproject2/src/Wall.cpp
 
 CMakeFiles/snake.dir/src/Wall.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/snake.dir/src/Wall.cpp.i"
-	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/kostia/code/myproject1/src/Wall.cpp > CMakeFiles/snake.dir/src/Wall.cpp.i
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/kostia/code/myproject2/src/Wall.cpp > CMakeFiles/snake.dir/src/Wall.cpp.i
 
 CMakeFiles/snake.dir/src/Wall.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/snake.dir/src/Wall.cpp.s"
-	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/kostia/code/myproject1/src/Wall.cpp -o CMakeFiles/snake.dir/src/Wall.cpp.s
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/kostia/code/myproject2/src/Wall.cpp -o CMakeFiles/snake.dir/src/Wall.cpp.s
 
 CMakeFiles/snake.dir/src/main.cpp.o: CMakeFiles/snake.dir/flags.make
-CMakeFiles/snake.dir/src/main.cpp.o: /home/kostia/code/myproject1/src/main.cpp
+CMakeFiles/snake.dir/src/main.cpp.o: /home/kostia/code/myproject2/src/main.cpp
 CMakeFiles/snake.dir/src/main.cpp.o: CMakeFiles/snake.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/home/kostia/code/myproject1/out/build/GCC 13.3.0 x86_64-linux-gnu/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_7) "Building CXX object CMakeFiles/snake.dir/src/main.cpp.o"
-	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/snake.dir/src/main.cpp.o -MF CMakeFiles/snake.dir/src/main.cpp.o.d -o CMakeFiles/snake.dir/src/main.cpp.o -c /home/kostia/code/myproject1/src/main.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/home/kostia/code/myproject2/out/build/GCC 13.3.0 x86_64-linux-gnu/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_7) "Building CXX object CMakeFiles/snake.dir/src/main.cpp.o"
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/snake.dir/src/main.cpp.o -MF CMakeFiles/snake.dir/src/main.cpp.o.d -o CMakeFiles/snake.dir/src/main.cpp.o -c /home/kostia/code/myproject2/src/main.cpp
 
 CMakeFiles/snake.dir/src/main.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/snake.dir/src/main.cpp.i"
-	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/kostia/code/myproject1/src/main.cpp > CMakeFiles/snake.dir/src/main.cpp.i
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/kostia/code/myproject2/src/main.cpp > CMakeFiles/snake.dir/src/main.cpp.i
 
 CMakeFiles/snake.dir/src/main.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/snake.dir/src/main.cpp.s"
-	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/kostia/code/myproject1/src/main.cpp -o CMakeFiles/snake.dir/src/main.cpp.s
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/kostia/code/myproject2/src/main.cpp -o CMakeFiles/snake.dir/src/main.cpp.s
 
 # Object files for target snake
 snake_OBJECTS = \
@@ -191,7 +191,7 @@ snake: CMakeFiles/snake.dir/build.make
 snake: /usr/lib/x86_64-linux-gnu/libSDL2.so
 snake: /usr/lib/x86_64-linux-gnu/libSDL2_ttf.so
 snake: CMakeFiles/snake.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir="/home/kostia/code/myproject1/out/build/GCC 13.3.0 x86_64-linux-gnu/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_8) "Linking CXX executable snake"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir="/home/kostia/code/myproject2/out/build/GCC 13.3.0 x86_64-linux-gnu/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_8) "Linking CXX executable snake"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/snake.dir/link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.
@@ -203,6 +203,6 @@ CMakeFiles/snake.dir/clean:
 .PHONY : CMakeFiles/snake.dir/clean
 
 CMakeFiles/snake.dir/depend:
-	cd "/home/kostia/code/myproject1/out/build/GCC 13.3.0 x86_64-linux-gnu" && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/kostia/code/myproject1 /home/kostia/code/myproject1 "/home/kostia/code/myproject1/out/build/GCC 13.3.0 x86_64-linux-gnu" "/home/kostia/code/myproject1/out/build/GCC 13.3.0 x86_64-linux-gnu" "/home/kostia/code/myproject1/out/build/GCC 13.3.0 x86_64-linux-gnu/CMakeFiles/snake.dir/DependInfo.cmake" "--color=$(COLOR)"
+	cd "/home/kostia/code/myproject2/out/build/GCC 13.3.0 x86_64-linux-gnu" && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/kostia/code/myproject2 /home/kostia/code/myproject2 "/home/kostia/code/myproject2/out/build/GCC 13.3.0 x86_64-linux-gnu" "/home/kostia/code/myproject2/out/build/GCC 13.3.0 x86_64-linux-gnu" "/home/kostia/code/myproject2/out/build/GCC 13.3.0 x86_64-linux-gnu/CMakeFiles/snake.dir/DependInfo.cmake" "--color=$(COLOR)"
 .PHONY : CMakeFiles/snake.dir/depend
 

@@ -38,6 +38,9 @@ bool pauseGame(Screen & screen, bool & pause) {
 			case Screen::Action::PAUSE:
 				pause = false;
 				break;
+			case Screen::Action::INGAMESETTINGS:
+				pause = false;
+				break;
 		}
 
 	}
@@ -119,6 +122,9 @@ int main(int argc, char ** argv) {
 				quit = true;
 				break;
 			case Screen::Action::PAUSE:
+				pause = true;
+				break;
+			case Screen::Action::INGAMESETTINGS:
 				pause = true;
 				break;
 			case Screen::Action::MOVE_UP:

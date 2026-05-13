@@ -1,1 +1,0 @@
-/usr/bin/g++ -g CMakeFiles/snake.dir/src/Collideable.cpp.o CMakeFiles/snake.dir/src/Food.cpp.o CMakeFiles/snake.dir/src/Screen.cpp.o CMakeFiles/snake.dir/src/Section.cpp.o CMakeFiles/snake.dir/src/Snake.cpp.o CMakeFiles/snake.dir/src/Wall.cpp.o CMakeFiles/snake.dir/src/main.cpp.o -o snake  /usr/lib/x86_64-linux-gnu/libSDL2.so /usr/lib/x86_64-linux-gnu/libSDL2_ttf.so 

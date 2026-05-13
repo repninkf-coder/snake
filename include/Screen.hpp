@@ -19,7 +19,7 @@ namespace SnakeGame {
  */
 class Screen {
 public:
-	enum Action { QUIT, MOVE_UP, MOVE_DOWN, MOVE_LEFT, MOVE_RIGHT, PAUSE };
+	enum Action { QUIT, MOVE_UP, MOVE_DOWN, MOVE_LEFT, MOVE_RIGHT, PAUSE, INGAMESETTINGS };
 	static cint S_WIDTH;
 	static cint S_HEIGHT;
 	static cint S_TEXT_X;

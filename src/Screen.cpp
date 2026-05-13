@@ -112,6 +112,9 @@ int Screen::processEvents() {
 					case SDLK_RETURN:
 						action = Action::PAUSE;
 						break;
+					case SDLK_ESCAPE:
+						action = Action::INGAMESETTINGS;
+						break;
 				}
 				break;
 		}

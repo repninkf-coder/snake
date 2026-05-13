@@ -4,7 +4,7 @@
 # compile CXX with /usr/bin/g++
 CXX_DEFINES = 
 
-CXX_INCLUDES = -I/home/kostia/code/myproject1/include -isystem /usr/include/SDL2
+CXX_INCLUDES = -I/home/kostia/code/myproject2/include -isystem /usr/include/SDL2
 
 CXX_FLAGS = -g -std=gnu++17
 
