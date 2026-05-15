@@ -32,7 +32,7 @@ struct Section: Collideable {
 	/**
 	 * @see Drawable#draw
 	 */
-	void draw(Screen & screen);
+	void draw(Screen & screen) override;
 
 	/**
 	 * Moves the section to another position according to a direction

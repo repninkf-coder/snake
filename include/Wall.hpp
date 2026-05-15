@@ -26,7 +26,7 @@ struct Wall: Collideable {
 	/**
 	 * @see Drawable#draw
 	 */
-	void draw(Screen & screen);
+	void draw(Screen & screen) override;
 };
 
 } // namespace SnakeGame

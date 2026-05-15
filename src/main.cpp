@@ -27,7 +27,7 @@ bool holdGame(Screen & screen, int millis) {
 }
 
 bool pauseGame(Screen & screen, bool & pause) {
-	int startTime = SDL_GetTicks();
+	//int startTime = SDL_GetTicks(); // never used
 	bool quit = false;
 	while (!quit && pause) {
 		int action = screen.processEvents();
@@ -35,7 +35,8 @@ bool pauseGame(Screen & screen, bool & pause) {
 			case Screen::Action::QUIT:
 				quit = true;
 				break;
-			case Screen::Action::PAUSE:
+			case Screen::Action::PAUSE: // to do, pause should not unpause the game
+				// while settings window is open
 				pause = false;
 				break;
 			case Screen::Action::INGAMESETTINGS:
@@ -96,7 +97,7 @@ int main(int argc, char ** argv) {
 
 	int score = 0;
 
-	if (!screen.init()) {
+	if (!screen.init()) { // duplicates in Screen?
 		SDL_Log("Error initializing screen");
 		return -1;
 	}
