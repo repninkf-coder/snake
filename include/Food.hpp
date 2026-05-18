@@ -23,7 +23,7 @@ struct Food: Collideable {
 
 	static const unsigned int S_FOOD_WIDTH;
 	static const int S_VALUE;
-
+	
 	/**
 	 * Default constructor for Food instances
 	 */

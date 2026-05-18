@@ -6,15 +6,16 @@
 #include "Screen.hpp"
 #include "Section.hpp"
 #include "Snake.hpp"
+#include "Map.hpp"
 
 namespace SnakeGame {
 
-const unsigned int Section::S_SECTION_WIDTH = 20;
+const unsigned int Section::S_SECTION_WIDTH = 20; 
 
-Section::Section(): Collideable(0, 0) {}
+Section::Section(): Collideable(0, 0, BODY) {}
 
-Section::Section(int x, int y):
-	Collideable(x, y) {}
+Section::Section(int x, int y, CellType type):
+	Collideable(x, y, type) {}
 
 void Section::draw(Screen & screen) {
 	for (int i = 0; i < S_SECTION_WIDTH; i++)

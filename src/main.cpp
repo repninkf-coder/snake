@@ -12,6 +12,7 @@
 #include "Food.hpp"
 #include "Wall.hpp"
 #include "Screen.hpp"
+#include "Map.hpp"
 #include "SDL2/SDL.h"
 
 using namespace SnakeGame;
@@ -48,11 +49,15 @@ bool pauseGame(Screen & screen, bool & pause) {
 	return quit;
 }
 
-void resetLevel(Snake & snake, Food & food, bool & starting) {
+void resetLevel(Map& map,Snake& snake, Food& food, bool& starting) {
 	snake.die();
 	snake.reset();
 	food = Food();
 	starting = true;
+	map.reset();
+	map.registerObject(food);
+	for (auto* section:snake.m_sections)
+		map.registerObject(*section);
 }
 
 void createWalls(std::vector<Wall *> & walls) {
@@ -76,13 +81,15 @@ void createWalls(std::vector<Wall *> & walls) {
 }
 
 void drawWalls(std::vector<Wall *> & walls, Screen & screen) {
-	for (auto wall: walls)
+	for (auto* wall: walls)
 		wall->draw(screen);
 }
 
-void freeWalls(std::vector<Wall *> & walls) {
-	for (auto wall: walls)
+void freeWalls(Map& map,std::vector<Wall *> & walls) {
+	for (auto* wall: walls) {
+		map.deregisterObject(*wall);
 		delete wall;
+	}
 	walls.clear();	
 }
 
@@ -92,8 +99,14 @@ int main(int argc, char ** argv) {
 	Screen screen;
 	Snake snake;
 	Food food;
+	Map map;
 	std::vector<Wall *> walls;
 	createWalls(walls);
+	map.registerObject(food);
+	for (auto* section:snake.m_sections)
+		map.registerObject(*section);
+	for (auto* wall: walls)
+		map.registerObject(*wall);
 
 	int score = 0;
 
@@ -153,21 +166,23 @@ int main(int argc, char ** argv) {
 
 		if (elapsed/10 % 6 == 0) {
 			if (!snake.move())
-				resetLevel(snake, food, starting);
+				resetLevel(map, snake, food, starting);
 			else {
-				if (snake.collidesWith(food)) {
+				if (map.collidesWith(*snake.head,FOOD)) {
+					map.registerObject(*snake.bodyBegin,BODY);
+					map.registerObject(*snake.head,HEAD);
 					food = Food();
+					map.registerObject(food);
 					score += Food::S_VALUE;
 					snake.addSection();
 				}
+				else {
+					map.deregisterObject(*snake.tail);
+				}
 
-				for (auto wall: walls)
-					if (snake.collidesWith(* wall))
-						resetLevel(snake, food, starting);
-
-				for (int i = 1; i < snake.m_sections.size(); i++)
-					if (snake.collidesWith(* snake.m_sections[i]))
-						resetLevel(snake, food, starting);
+				if (map.collidesWith(*snake.head,WALL) || 
+						map.collidesWith(*snake.head,BODY))
+					resetLevel(map, snake, food, starting);
 			}
 		}
 
@@ -180,7 +195,8 @@ int main(int argc, char ** argv) {
 		}
 	}
 
-	freeWalls(walls);
+	freeWalls(map,walls);
+	delete &map;
 	screen.close();
 
 	return 0;

@@ -15,7 +15,7 @@ const Uint8 Wall::S_WALL_BLUE = 0x08;
 
 const unsigned int Wall::S_WALL_WIDTH = 20;
 
-Wall::Wall(int x, int y): Collideable(x, y) {}
+Wall::Wall(int x, int y): Collideable(x, y, WALL) {}
 
 void Wall::draw(Screen & screen) {
 	for (int i = 0; i < S_WALL_WIDTH; i++)

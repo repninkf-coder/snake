@@ -27,7 +27,7 @@ struct Section: Collideable {
 	/**
 	 * @see Collideable#Collideable(int, int)
 	 */
-	Section(int x, int y);
+	Section(int x, int y, CellType type);
 
 	/**
 	 * @see Drawable#draw

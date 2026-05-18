@@ -16,15 +16,23 @@ const int Snake::S_INITIAL_SPEED = 1;
 cint Snake::S_INITIAL_DIRECTION = Snake::Direction::RIGHT;
 cint Snake::S_N_SECTS = 8;
 cint Snake::S_INITIAL_LIVES = 3;
+Section* head = nullptr;
+Section* bodyBegin = nullptr;
+Section* tail = nullptr;
 
 Snake::Snake(): m_speed(Snake::S_INITIAL_SPEED), m_lives(Snake::S_INITIAL_LIVES),
 	m_direction(S_INITIAL_DIRECTION), m_hasUpdated(false) {
-	Section * newSection = nullptr;
-	for (int i = 0; i < S_N_SECTS; i++) {
+	Section* newSection = nullptr;
+	newSection = new Section(Screen::S_WIDTH/2, 3*Section::S_SECTION_WIDTH, HEAD);
+	m_sections.push_back(newSection);
+	for (int i = 1; i < S_N_SECTS; i++) {
 		newSection = new Section(Screen::S_WIDTH/2 - i*Section::S_SECTION_WIDTH,
-			3*Section::S_SECTION_WIDTH);
+			3*Section::S_SECTION_WIDTH, BODY);
 		m_sections.push_back(newSection);
 	}
+	head = m_sections[0];
+	bodyBegin = m_sections[1];
+	tail = m_sections[S_N_SECTS-1];
 }
 
 Snake::~Snake() {
@@ -52,11 +60,16 @@ void Snake::updateDirection(int direction) {
 }
 
 bool Snake::move() {
-	for (int i = m_sections.size()-1; i > 0; i--)
+	int N = m_sections.size();
+	for (int i = N-1; i > 0; i--)
 		m_sections[i]->move(m_sections[i]->
 			calculateDirection(* m_sections[i-1]));
 
 	m_sections[0]->move(m_direction);
+
+	head = m_sections[0];
+	bodyBegin = m_sections[1];
+	tail = m_sections[N-1];
 
 	m_hasUpdated = false;
 
@@ -82,10 +95,15 @@ void Snake::freeSections() {
 }
 
 void Snake::resetSections() {
-	for(int i = S_N_SECTS; i < m_sections.size(); i++)
+	int N = m_sections.size();
+	for(int i = S_N_SECTS; i < N; i++)
 		delete m_sections[i];
 
 	m_sections.erase(m_sections.begin() + S_N_SECTS, m_sections.end());
+
+	head = m_sections[0];
+	bodyBegin = m_sections[1];
+	tail = m_sections[N-1];
 
 	for (int i = 0; i < S_N_SECTS; i++){
 		m_sections[i]->m_x = Screen::S_WIDTH/2 - Section::S_SECTION_WIDTH*i;
@@ -126,8 +144,12 @@ void Snake::addSection() {
 			y = m_sections[N-1]->m_y;
 			break;
 	}
-	Section * newSection = new Section(x,y);
-	m_sections.push_back(newSection);	
+	Section * newSection = new Section(x,y,BODY);
+	m_sections.push_back(newSection);
+	
+	head = m_sections[0];
+	bodyBegin = m_sections[1];
+	tail = m_sections[N-1];
 }
 
 void Snake::toString() {  // TODO Remove. For debugging purposes

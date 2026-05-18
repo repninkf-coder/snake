@@ -28,6 +28,10 @@ struct Snake {
 	int m_direction;
 	bool m_hasUpdated;
 
+	Section* head;
+	Section* bodyBegin;
+	Section* tail;
+
 	std::vector<Section *> m_sections;
 
 	/**

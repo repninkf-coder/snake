@@ -16,14 +16,14 @@ namespace SnakeGame {
  */
 struct Drawable {	
 	int m_x;
-	int m_y;	
+	int m_y;
 
 	/**
-	 * Initialices Drawable object with a position
+	 * Initializes Drawable object with a position
 	 * @param x X position of this object
 	 * @param y Y position of this object
 	 */
-	Drawable(int x, int y): m_x(x), m_y(y) {}
+	Drawable(int x, int y);
 
 	/**
 	 * Draws on screen this object
@@ -32,7 +32,7 @@ struct Drawable {
 	virtual void draw(Screen & screen) = 0;
 };
 
-} // namespace SnakeGame
+}; // namespace SnakeGame
 
 #endif // DRAWABLE_HPP
 

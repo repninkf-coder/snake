@@ -6,6 +6,7 @@
 #include "SDL2/SDL.h"
 #include "Screen.hpp"
 #include "Drawable.hpp"
+#include "Cell.hpp"
 
 #ifndef COLLIDEABLE_HPP
 #define COLLIDEABLE_HPP
@@ -18,12 +19,15 @@ namespace SnakeGame {
  * are in the same position a collision is assumed
  */
 struct Collideable: Drawable {
+
+	static CellType type;
+
 	/**
 	 * Creates an Collideable instance with a position
 	 * @param x X position of this object
 	 * @param y Y position of this object
 	 */
-	Collideable(int x, int y);
+	Collideable(int x, int y, CellType type);
 
 	/**
 	 * Validates whether there is a collision between this object and another
@@ -31,8 +35,11 @@ struct Collideable: Drawable {
 	 * @return boolean indicating whether collision occurs
 	 */
 	bool collidesWith(Collideable & other);
+
+	
+
 };
 
-} // namespace SnakeGame
+}; // namespace SnakeGame
 
 #endif // COLLIDEABLE_HPP
